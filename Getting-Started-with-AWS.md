@@ -5,6 +5,10 @@ If you do not have an AWS account, sign up for it.
 This creates a root account in AWS console. 
 Sign in with the root account in AWS console.
 
+# Click on Identity and Access Management (IAM)
+https://console.aws.amazon.com/iam/home?region=ca-central-1#/home
+
+
 # Set up Alerts for Budgets
 Set up an alert to make sure that you are warned when certain budget is exceeded.
 https://www.cloudforecast.io/blog/how-to-create-billing-alerts-for-your-aws-costs/
