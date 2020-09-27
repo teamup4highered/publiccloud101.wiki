@@ -9,7 +9,7 @@ Sign in with the root account in AWS console.
 Set up an alert to make sure that you are warned when certain budget is exceeded.
 https://www.cloudforecast.io/blog/how-to-create-billing-alerts-for-your-aws-costs/
 
-Review the Free Tire Information:
+Review the Free Tier Information:
 https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/tracking-free-tier-usage.html
 
 Review Avoiding Unexpected Charges:
