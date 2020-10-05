@@ -13,7 +13,7 @@ Login as root to the AWS console. In Services, search for IAM and open the servi
 This is done on [My Security Credentials](https://console.aws.amazon.com/iam/home?#/security_credentials) page
 1. Create Admin Group and Admin user for yourself
 https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-group.html
-1. Review and implement as needed the [Security Best Parcices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+1. Review and implement as needed the rest of the [Security Best Parcices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
 
 
 # Set up Alerts for Budgets
