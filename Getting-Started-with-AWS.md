@@ -18,6 +18,8 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-gr
 
 # Set up Alerts for Budgets
 Set up an alert to make sure that you are warned when certain budget is exceeded.
+
+Login as root to AWS console. In services, search for Billing. Follow the document below to set up budget alerts.
 https://www.cloudforecast.io/blog/how-to-create-billing-alerts-for-your-aws-costs/
 
 Review the Free Tier Information:
