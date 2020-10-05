@@ -5,8 +5,15 @@ If you do not have an AWS account, sign up for it.
 This creates a root account in AWS console. 
 Sign in with the root account in AWS console.
 
-# Click on Identity and Access Management (IAM)
-https://console.aws.amazon.com/iam/home?region=ca-central-1#/home
+# Security in Identity and Access Management (IAM) Service
+
+Login as root to the AWS console. In Services, search for IAM and open the service. Then review and set the following security settings.
+
+1. Enable Multi Factor Authentication for the root user
+This is done on [My Security Credentials](https://console.aws.amazon.com/iam/home?#/security_credentials) page
+1. Create Admin Group and Admin user for yourself
+https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-group.html
+1. Review and implement as needed the [Security Best Parcices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
 
 
 # Set up Alerts for Budgets
