@@ -15,10 +15,6 @@ This is done on [My Security Credentials](https://console.aws.amazon.com/iam/hom
 https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-group.html
 1. Review and implement as needed the rest of the [Security Best Parcices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
 
-# Next Steps
-Log out from the root account. Login as an IAM user and start the AWS service that you need.
-
-
 # Set up Alerts for Budgets
 Set up an alert to make sure that you are warned when certain budget is exceeded.
 
@@ -31,4 +27,6 @@ https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/tracking-free-tier-
 Review Avoiding Unexpected Charges:
 https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/checklistforunwantedcharges.html
 
+# Next Steps
+Log out from the root account. Login as an IAM user and start the AWS service that you need.
  
