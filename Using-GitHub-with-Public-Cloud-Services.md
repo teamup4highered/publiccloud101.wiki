@@ -10,6 +10,8 @@ We manage the access to the GitHub repositories with Personal Access Token (PAT)
 
 # Adding a GitHub repository to AWS Sagemaker
 
+To get started with Sagemaker in AWS use this document: https://docs.aws.amazon.com/sagemaker/latest/dg/nbi.html
+
 Follow the chapter for "Add a Git Repository to Your Amazon SageMaker Account" from this document
 https://docs.aws.amazon.com/sagemaker/latest/dg/nbi-git-resource.html 
 * A public repository did not require secret to pull out from GitHub in Sagemaker if the Sagemaker notebook is created with the external repository.
