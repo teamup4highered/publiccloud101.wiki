@@ -3,7 +3,7 @@
 ### Sign in to Aws SageMaker console 
 *  To sign in to SageMaker https://console.aws.amazon.com/sagemaker
 
-## Create Jupyter notebook instances 
+### Creating Jupyter notebook instances 
 
 
 
