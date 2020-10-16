@@ -4,6 +4,8 @@
 *  To sign in to SageMaker https://console.aws.amazon.com/sagemaker
 
 ### Creating Jupyter notebook instances 
+* To create a notebook instances https://ca-central-1.console.aws.amazon.com/sagemaker/home?region=ca-central-1#/notebook-instances
+
 
 
 
