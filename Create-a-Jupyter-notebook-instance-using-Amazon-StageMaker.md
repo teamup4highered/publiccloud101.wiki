@@ -5,6 +5,9 @@
 
 ### Creating Jupyter notebook instances 
 * To create a notebook instances https://ca-central-1.console.aws.amazon.com/sagemaker/home?region=ca-central-1#/notebook-instances
+* Create a name for your notebook instances 
+* Choose your notebook instance type 
+
 
 
 
