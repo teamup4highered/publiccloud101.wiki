@@ -8,7 +8,8 @@
 * Create a name for your notebook instances 
 * Choose your notebook instance type (depending on size)  Note: ml.t2.medium this is the default for general standard purposes. 
 
-# Permission and Encryption 
+###  Permission and Encryption 
+* 
 
 
 
