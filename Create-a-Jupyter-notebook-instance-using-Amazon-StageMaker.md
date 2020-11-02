@@ -9,7 +9,10 @@
 * Choose your notebook instance type (depending on size)  Note: ml.t2.medium this is the default for general standard purposes. 
 
 ###  Permission and Encryption 
+* Select an IAM role - You can create a new one or select an existing one.  
+* For access control, Select Specific S3 buckets or any S3 bucket. 
 * 
+
 
 
 
