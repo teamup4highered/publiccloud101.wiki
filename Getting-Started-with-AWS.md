@@ -27,9 +27,9 @@ https://www.cloudforecast.io/blog/how-to-create-billing-alerts-for-your-aws-cost
 > In a nutshell, there are two ways to monitor costs - budgets and billing alerts. 
 
  >>  Budgets are newer application with more options suitable for complex organizations.
-Login as root to AWS console. In services, search for Billing. Create Budget. Create Budget report.
+Login as root to AWS console. In services, search for AWS Budgets. Create Budget. Create Budget report.
 
- >>  Billing alerts are older application with less options and simple for smaller teams. This is based on the CloudWatch service. CloudWatch service is included in the AWS Always Free tier for up to 10 alerts.
+ >>  Billing alerts are older application with less options and suitable for smaller teams. This is based on the CloudWatch service. CloudWatch service is included in the AWS Always Free tier for up to 10 alerts. Login as root to AWS console. In services, search for CloudWatch.
 
 3) Review Avoiding Unexpected Charges and configure as needed:
 https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/checklistforunwantedcharges.html
