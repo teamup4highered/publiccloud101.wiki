@@ -24,7 +24,7 @@ https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/tracking-free-tier-
 2) Set up cost alerts. There is a detailed explanation about cost alerts in this article:
 https://www.cloudforecast.io/blog/how-to-create-billing-alerts-for-your-aws-costs/
 
-> This is a short summary of implementation. There are two ways to monitor costs - budgets and billing alerts. 
+> In a nutshell, there are two ways to monitor costs - budgets and billing alerts. 
 
  >>  Budgets are newer application with more options suitable for complex organizations.
 Login as root to AWS console. In services, search for Billing. Create Budget. Create Budget report.
