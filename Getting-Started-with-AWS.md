@@ -18,13 +18,20 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-gr
 # Set up Alerts for Budgets
 Set up an alert to make sure that you are warned when certain budget is exceeded.
 
-Login as root to AWS console. In services, search for Billing. Follow the document below to set up budget alerts.
-https://www.cloudforecast.io/blog/how-to-create-billing-alerts-for-your-aws-costs/
-
-Review the Free Tier Information:
+1) Review the Free Tier Information and enable the Free Tier Alerts:
 https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/tracking-free-tier-usage.html
 
-Review Avoiding Unexpected Charges:
+2) Set up cost alerts. There is a detailed explanation about cost alerts in this article:
+https://www.cloudforecast.io/blog/how-to-create-billing-alerts-for-your-aws-costs/
+
+This is a short summary of implementation. There are two ways to monitor costs - budgets and billing alerts. 
+
+1. Budgets are newer application with more options suitable for complex organizations.
+Login as root to AWS console. In services, search for Billing. Create Budget. Create Budget report.
+
+1. billing alerts are older application with less options and simple for smaller teams. This is based on the CloudWatch service. CloudWatch service is included in the AWS Always Free tier for up to 10 alerts.
+
+3) Review Avoiding Unexpected Charges and configure as needed:
 https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/checklistforunwantedcharges.html
 
 # Next Steps
