@@ -16,6 +16,11 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-gr
 1. Review and implement as needed the rest of the [Security Best Parcices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
 
 # Set up Alerts for Budgets
+
+AWS offers free tire services however they can be exceeded accidentally if not monitored. The article on [Getting started with AWS and keeping the free tire free](https://towardsdatascience.com/getting-started-with-aws-keeping-the-free-tier-free-a063f593b696) is a good starting point to learn about monitoring AWS usage.
+
+We will summarize below only a few tips on the topic.
+
 Set up an alert to make sure that you are warned when certain budget is exceeded.
 
 1) Review the Free Tier Information and enable the Free Tier Alerts:
